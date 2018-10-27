@@ -1,5 +1,9 @@
 ## Starter Guide
 
+### Other languages
+
+* [Español](https://thescienceofcode.azurewebsites.net/Articles/Show/5bd4c94744064a5fd47ad3cd)
+
 ### Pre-requisites
 
 * [Visual Studio 2017](https://visualstudio.microsoft.com/) installed and updated.
