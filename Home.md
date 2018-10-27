@@ -24,7 +24,7 @@
 
   ![Open folder](https://equilaterus.github.io/assets/img/bootstrap4starterkit/OpenFolder.PNG)
 
-* Copy the files from the ZIP file that you've previously downloaded form our repo. It will ask you to replace some files, say YES. At the end it should look like this:
+* Copy the files that are **inside on the kit folder from the ZIP file** that you've previously downloaded form our repo. It will ask you to replace some files, say YES. At the end it should look like this:
 
   ![Copy files](https://equilaterus.github.io/assets/img/bootstrap4starterkit/CopyFiles.PNG)
 
