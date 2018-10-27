@@ -8,7 +8,7 @@
 
 ### Preparing your project
 
-* Create a new Web project on Visual Studio 2017. This *StarterKit* is optimized for **MVC ASP Core 2.1 applications**, you may find some differences on thi guide if you are using other ASP Core versions. *This kit is not compatible with ASP Net Framework*.
+* Create a new Web project on Visual Studio 2017. This *StarterKit* is optimized for **MVC ASP Core 2.1 applications**, you may find some differences on this guide if you are using other ASP Core versions. *This kit is not compatible with ASP Net Framework*.
 
 * Let's clean up your project from some unnecessary files. Remove the following folders:
 
