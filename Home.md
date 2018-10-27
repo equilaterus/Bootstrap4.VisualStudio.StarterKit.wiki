@@ -1,5 +1,11 @@
 ## Starter Guide
 
+### Pre-requisites
+
+* [Visual Studio 2017](https://visualstudio.microsoft.com/) Installed and Updated.
+
+* [Web Essentials installed](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebExtensionPack2017)
+
 ### Preparing your project
 
 * Create a new Web project on Visual Studio 2017. This *StarterKit* is optimized for **MVC ASP Core 2.1 applications**, you may find some differences on thi guide if you are using other ASP Core versions. *This kit is not compatible with ASP Net Framework*.
