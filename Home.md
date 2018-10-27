@@ -2,9 +2,9 @@
 
 ### Pre-requisites
 
-* [Visual Studio 2017](https://visualstudio.microsoft.com/) Installed and Updated.
+* [Visual Studio 2017](https://visualstudio.microsoft.com/) installed and updated.
 
-* [Web Essentials installed](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebExtensionPack2017)
+* [Web Essentials](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebExtensionPack2017) installed.
 
 ### Preparing your project
 
